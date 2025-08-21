@@ -11,7 +11,8 @@ const HeroSection = ({ user, onLocationSearch }) => {
 
   const handleLocationSearch = () => {
     if (searchLocation?.trim()) {
-      onLocationSearch(searchLocation);
+      // Navigate to search results page with query parameters
+      navigate(`/search?q=${encodeURIComponent(searchLocation.trim())}&city=${encodeURIComponent(searchLocation.trim())}`);
     }
   };
 
