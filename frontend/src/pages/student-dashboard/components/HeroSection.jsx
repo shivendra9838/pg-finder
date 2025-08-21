@@ -83,8 +83,7 @@ const HeroSection = ({ user, onLocationSearch }) => {
             <button
               key={index}
               onClick={() => {
-                setSearchLocation(location);
-                onLocationSearch(location);
+                navigate(`/search?city=${encodeURIComponent(location)}`);
               }}
               className="px-3 py-1 text-sm bg-muted hover:bg-muted/80 text-muted-foreground hover:text-foreground rounded-full transition-colors duration-200"
             >
